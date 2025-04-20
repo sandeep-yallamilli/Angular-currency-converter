@@ -6,7 +6,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)
 ![Sass](https://img.shields.io/badge/Sass-CC6699?logo=sass&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?logo=bootstrap&logoColor=white)
-![workflow](https://github.com/daniel-szulc/angular-currency-converter/actions/workflows/pages/pages-build-deployment/badge.svg)
+![workflow](https://sandeep-yallamilli.github.io/Currency-Converter/actions/workflows/pages/pages-build-deployment/badge.svg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 </div>
 
@@ -15,7 +15,7 @@
 💱 A simple currency converter created using Angular 14 💵.
 The project gets the currency rate from [ExchangeRate-API](https://www.exchangerate-api.com/docs/free).
 
-Please check out [the demo](https://daniel-szulc.github.io/angular-currency-converter).
+Please check out [the demo]( https://sandeep-yallamilli.github.io/Currency-Converter/).
 
 ## Screenshots
 
@@ -37,7 +37,7 @@ Please check out [the demo](https://daniel-szulc.github.io/angular-currency-conv
 
 ## Try It
 
-🔗 [daniel-szulc.github.io/angular-currency-converter](https://daniel-szulc.github.io/angular-currency-converter)
+🔗 [sandeep-yallamilli.github.io/Currency-Converter/]( https://sandeep-yallamilli.github.io/Currency-Converter/)
 
 ## License
 
