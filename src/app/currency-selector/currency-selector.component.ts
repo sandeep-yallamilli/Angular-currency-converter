@@ -53,14 +53,18 @@ export class CurrencySelectorComponent implements OnInit {
   {
     console.log("showDropdown");
     this.edited = false;
-     this.elementCurrenciesList.className = "dropdown-menu scrollable-menu show";
+    if (this.elementCurrenciesList) {
+      this.elementCurrenciesList.className = "dropdown-menu scrollable-menu show";
+    }
   }
 
   HideDropdown()
   {
     console.log("hideDropdown");
-   this.edited = true;
-   this.elementCurrenciesList.className = "dropdown-menu scrollable-menu";
+    this.edited = true;
+    if (this.elementCurrenciesList) {
+      this.elementCurrenciesList.className = "dropdown-menu scrollable-menu";
+    }
   }
 
 
@@ -90,17 +94,13 @@ export class CurrencySelectorComponent implements OnInit {
 
   ngAfterViewInit(): void{
 
-    this.elementCurrenciesList = document.getElementById('currenciesList ' + this.selectorId)
-    this.selectCurrencyOnStart();
+    this.elementCurrenciesList = document.getElementById('currenciesList ' + this.selectorId);
 
   }
 
   ngOnInit(): void {
     this.currencies = this.service.getCurrencies();
-
-    this.selectedCurrency = this.service.getCurrencies()[0];
-    this.changeCurrency(this.service.getCurrencies()[0]);
-
+    this.selectCurrencyOnStart();
   }
 
 

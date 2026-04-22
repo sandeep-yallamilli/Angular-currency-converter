@@ -46,17 +46,19 @@ export class AppComponent implements OnInit, AfterViewInit {
   }
 
   public selectFrom = (currency: Currency): void =>{
-    this._from=currency;
-    if(this.isResult)
-      this.exchange();
-
+    setTimeout(() => {
+      this._from=currency;
+      if(this.isResult)
+        this.exchange();
+    });
   }
 
   public selectTo = (currency: Currency): void =>{
-    this.to=currency;
-    if(this.isResult)
-      this.exchange();
-
+    setTimeout(() => {
+      this.to=currency;
+      if(this.isResult)
+        this.exchange();
+    });
   }
 
   changeAmountValue(){
