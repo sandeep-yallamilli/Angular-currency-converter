@@ -14,7 +14,7 @@
   </div>
 
 
-  <ul [id]="'currenciesList ' + selectorId"  (mouseover)="ignoreFocusOut=currencies.length>0" (mouseout)="ignoreFocusOut=false"  class="dropdown-menu scrollable-menu" role="menu" aria-labelledby="dropdownMenuButton">
+  <ul #currenciesList [id]="'currenciesList ' + selectorId"  (mouseover)="ignoreFocusOut=currencies.length>0" (mouseout)="ignoreFocusOut=false"  class="dropdown-menu scrollable-menu" role="menu" aria-labelledby="dropdownMenuButton">
     <li *ngFor="let currency of currencies">
       <app-currencies [currency]="currency" [selectCurrency]="selectCurrency"></app-currencies>
     </li>

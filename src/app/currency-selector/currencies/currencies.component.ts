@@ -1,4 +1,5 @@
 import {Component, Input, OnInit, ViewChild, ViewContainerRef} from '@angular/core';
+import { Currency } from '../../Currency';
 
 @Component({
   selector: 'app-currencies',
@@ -7,12 +8,11 @@ import {Component, Input, OnInit, ViewChild, ViewContainerRef} from '@angular/co
 })
 export class CurrenciesComponent{
 
-  @Input() selectCurrency;
-  @Input() currency;
+  @Input() currency: Currency;
+  @Input() selectCurrency: (currency: Currency) => void;
 
 
-  public selectCurrencyFunc(currency){
-    console.log(currency);
+  public selectCurrencyFunc(currency: Currency){
     this.selectCurrency(currency);
   }
 

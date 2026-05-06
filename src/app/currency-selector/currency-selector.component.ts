@@ -22,7 +22,8 @@ export class CurrencySelectorComponent implements OnInit {
   public findCurrency;
   public ignoreFocusOut=false;
   public noResultsFind = false;
-  @ViewChild('search_input', {static: false}) search_input;
+  @ViewChild('search_input', {static: false}) search_input: any;
+  @ViewChild('currenciesList', {static: false}) currenciesList: any;
 
   constructor(private changeDetector: ChangeDetectorRef,  public service: CurrencyServiceComponent) {
 
@@ -51,19 +52,17 @@ export class CurrencySelectorComponent implements OnInit {
 
   ShowDropdown()
   {
-    console.log("showDropdown");
     this.edited = false;
-    if (this.elementCurrenciesList) {
-      this.elementCurrenciesList.className = "dropdown-menu scrollable-menu show";
+    if (this.currenciesList) {
+      this.currenciesList.nativeElement.className = "dropdown-menu scrollable-menu show";
     }
   }
 
   HideDropdown()
   {
-    console.log("hideDropdown");
     this.edited = true;
-    if (this.elementCurrenciesList) {
-      this.elementCurrenciesList.className = "dropdown-menu scrollable-menu";
+    if (this.currenciesList) {
+      this.currenciesList.nativeElement.className = "dropdown-menu scrollable-menu";
     }
   }
 
@@ -93,8 +92,6 @@ export class CurrencySelectorComponent implements OnInit {
   }
 
   ngAfterViewInit(): void{
-
-    this.elementCurrenciesList = document.getElementById('currenciesList ' + this.selectorId);
 
   }
 

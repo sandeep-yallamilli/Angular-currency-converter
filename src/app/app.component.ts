@@ -17,17 +17,17 @@ import {CurrencyServiceComponent} from "./currency-service/currency-service.comp
 })
 export class AppComponent implements OnInit, AfterViewInit {
 
-  title = 'currency-exchange';
+  public title = 'currency-exchange';
   public isDataAvailable = false;
   public failedToLoad = false;
-  private _from;
-  private to;
-  public amount_value;
-  @ViewChild('from') fromCmp;
-  @ViewChild('to') toCmp;
-  @ViewChild('amount_input', {static: false}) amount_input;
-  @ViewChild('submitBtn', {static: false}) submitBtn;
-  @ViewChild('formExchange', {static: false}) formExchange;
+  public _from: Currency;
+  public to: Currency;
+  public amount_value: any;
+  @ViewChild('from') fromCmp: any;
+  @ViewChild('to') toCmp: any;
+  @ViewChild('amount_input', {static: false}) amount_input: any;
+  @ViewChild('submitBtn', {static: false}) submitBtn: any;
+  @ViewChild('formExchange', {static: false}) formExchange: any;
 
   public resultFrom;
   public resultTo;
@@ -112,7 +112,9 @@ export class AppComponent implements OnInit, AfterViewInit {
 
 
   windowResize(): void{
-    this.submitBtn.nativeElement.style.width = this.formExchange.nativeElement.style.width;
+    if (this.submitBtn && this.formExchange) {
+      this.submitBtn.nativeElement.style.width = this.formExchange.nativeElement.offsetWidth + 'px';
+    }
   }
 
   ngAfterViewInit(): void {
